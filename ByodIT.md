@@ -2,7 +2,7 @@
 
 Aesthical Hybrid Living Device based on Winogradsky collumn. Please, read our description and documentation project.
 
-# Ethereum
+## 1.Ethereum
 (documentation in progress)
 
 This page describes the setup of a local blockchain (using Parity client) and the ByodIT  application on a Raspberry Pi 3., sometimes inspire by [DAISEE](https://github.com/DAISEE) sometimes forked on DAISEE.
