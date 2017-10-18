@@ -9,7 +9,7 @@ Installer & utiliser Ethereum sur un raspberry 3 pour le proto BYodIT ou d'autre
 ## Summary // Sommaire
 
 1. [What is ByodIT](https://github.com/LeBiome/Proto_et_Projets/wiki/1.-BoydIT)?
-2. [Ethereum for Byodi](https://github.com/LeBiome/Proto_et_Projets/wiki/2.-Ethereum-for-ByodIT), This page describes the setup of a local blockchain (using Parity client) and the future ByodIT application on a Raspberry Pi 3.
+2. [Ethereum for ByodIT](https://github.com/LeBiome/Proto_et_Projets/wiki/2.-Ethereum-for-ByodIT), This page describes the setup of a local blockchain (using Parity client) and the future ByodIT application on a Raspberry Pi 3.
 
 ## Pré-requi // prerequisite
 
