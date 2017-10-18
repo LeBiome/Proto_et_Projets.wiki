@@ -15,7 +15,7 @@ Installer & utiliser Ethereum sur un raspberry 3 pour le proto BYodIT ou d'autre
 
 Tout d’abord, avant d’utiliser votre Raspberry Pi, il vous faudra :
 
-* une carte SD (minimum 10 Go pour être à l’aise) ;
+* une carte SD (minimum 32 Go pour être à l’aise) ;
 * un câble HDMI ;
 * un câble Ethernet ;
 * un chargeur de smartphone (micro-USB vers USB) ;
